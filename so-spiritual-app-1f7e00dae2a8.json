@@ -1,0 +1,13 @@
+{
+  "type": "service_account",
+  "project_id": "so-spiritual-app",
+  "private_key_id": "1f7e00dae2a8da64f870b20cbb621898a27e863e",
+  "private_key": "-----BEGIN PRIVATE KEY-----\nMIIEvgIBADANBgkqhkiG9w0BAQEFAASCBKgwggSkAgEAAoIBAQDAcHIYGT/Vfvdu\ncImcDH5Md9CKNPjUHh+uORRvvl2HUCZM5skgHD9MmvvtZQmJK3HpM2J9xILYsUxi\n9R/CCZyCy+i8oSvAY1WwvxxYdO2T6vhqVAFMg0ub3RrHieGW5o5c7xg0yV69CNjN\n02tr+PV1+P1Az3wu+41JWRO6O62yfeHpjB90BLDKeVjfQH8TF0otgninVWfA6pPC\nREpnbosAEKI65A9g1CQ+kv/RwZ+Z1CBfxcVpLn2au66A8hHr4IuhyBJftV4STdL5\n/tdiDn4nzCIKS5Qr8f5NF87rjISOPHW2p4KZt6+NXtO7/BDgnlmWWEL+tlwJ/jG/\nvXp7pcDzAgMBAAECggEAU3AN0CwWdNutrblmuP3jvwUOKvaH0vTSuKgwF7k69UIH\nsT05hE4rFex3AfnWdh6br8ijUjOjpg/NtnRg1jFzpnSCD1N0VGDdlRpv0Fy2a/Wr\nyvJsc7/TxxtJkq3SXarOnDXg0XZkOOM+mZOrFnAmAYY5TGIKDpbsLhrMxmk8yVAx\nt0BxCmmU5Fg+chaIvzyYa9GdoE+QmG5crqXy7h6G2JZQItaR1Wofuax+Qffe35bC\n7JvpVIzHEvRfJI7xfZL8uOF9XMletGDrBHjaS4/WIA1Pk3PtkfauAFYKjmZKkSEA\nt0hEhJpKhaNxjXlCb1wdKBJXgBLS+1Au+P/ZWbAYNQKBgQDocYoL/PrOGqYtof0K\nnmrh/d+f1GijjCmWwQRefoBoA1OLHbfnCbr10B9GQmu0ErlxEsnmtT89a4F5dX3q\nWHzdM9CUNa/reSI2Tq7r1gqPhxukOWd5i/BxGC+2OApA0kOtMDu6VV1EoKOBkdNr\nbbxONybl9jUt6lJpNEy56PsqJQKBgQDT8Qt7xRtAnx7jakzt9b/NYwdRVMpQ86ri\nHxY9aksSMErLIRgY3NSxQoju28XTBxZWdT4o8XmoTkvFCxxQlK/YwX0laY+Th3K+\nq7gBTzF7FgxERsxo4S9lIj0/YxlRLTm1klziB6axUrBT+xQcV3e31AKdO7pSAGF1\nrT1sgg73NwKBgQCW3ytFQLziDjYSpHQD8nNZoFkH+uy4Sv+rlDjrxJw/5vjQ8Ucu\ntQgfCSljhzU1OnoXRKS8FKSpjyAI4BQMicbyJPGbYYWAB64HJecvuEw+gOmWHJRn\nNkeogJRnZ9Rv4op+3THHbiUNqF64eRiLQDzbX7zlwnseBFvdYU7z1J9B6QKBgBte\nYjw+bNGAes2lOX/1HyqXoidHisS/Yo7GsumFY2Ja6B2pDWKQicrGK8akjLw+iwzp\nIPjKjgpE6hXs5GAngzm7ary9D/ReJlwm8qEAqAQcCcN7XQQiKCuoKz6XPnq0G2Ku\nHt51XHpDkk+V+bfbN7N+ZkQFpX7XW76Fe4wak3IrAoGBAOTREWIPh+7wdgEQiX8B\nXBT0iDUWplGUpLc+e4QRLnJ2pUL63AfFlgupmDhD+2OYSNwHtqRbBytZ0qszKGHm\n0FV77Y+jbKZ0oqZIYNQhbkHRGlWSs9nYpTnjH+N1i/8FJjBL2q+4R5QxcStLkxcO\nWXOD0mRB+pK/nk58Rw0XbZgF\n-----END PRIVATE KEY-----\n",
+  "client_email": "revenuecat@so-spiritual-app.iam.gserviceaccount.com",
+  "client_id": "115074162996700025570",
+  "auth_uri": "https://accounts.google.com/o/oauth2/auth",
+  "token_uri": "https://oauth2.googleapis.com/token",
+  "auth_provider_x509_cert_url": "https://www.googleapis.com/oauth2/v1/certs",
+  "client_x509_cert_url": "https://www.googleapis.com/robot/v1/metadata/x509/revenuecat%40so-spiritual-app.iam.gserviceaccount.com",
+  "universe_domain": "googleapis.com"
+}

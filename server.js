@@ -1,6 +1,7 @@
 import express from 'express';
 import cors from 'cors';
 import fetch from 'node-fetch';
+import { google } from 'googleapis';
 
 const app = express();
 
@@ -10,8 +11,32 @@ app.use(express.json({ limit: '25mb' }));
 const PORT = process.env.PORT || 3000;
 const OPENAI_API_KEY = process.env.OPENAI_API_KEY;
 
+const auth = new google.auth.GoogleAuth({
+  keyFile: 'so-spiritual-app-1f7e00dae2a8.json',
+  scopes: ['https://www.googleapis.com/auth/androidpublisher'],
+});
+
 app.get('/', (req, res) => {
   res.send('Serveur Scanner So-Spiritual OK');
+});
+
+app.get('/google-play-check', async (req, res) => {
+  try {
+    const client = await auth.getClient();
+
+    return res.json({
+      success: true,
+      message: 'Connexion Google Play API OK',
+      email: client.email || 'Compte service connecté',
+    });
+  } catch (error) {
+    console.error('Erreur Google Play API :', error);
+    return res.status(500).json({
+      success: false,
+      error: 'Connexion Google Play API impossible.',
+      details: error.message,
+    });
+  }
 });
 
 app.post('/scan', async (req, res) => {
@@ -120,8 +145,7 @@ Règles :
         parsed.shortDescription || 'Aucune description disponible.',
       color: parsed.color || 'Inconnue',
       probableFamily: parsed.probableFamily || 'Inconnue',
-      warning:
-        parsed.warning || 'Identification indicative uniquement.',
+      warning: parsed.warning || 'Identification indicative uniquement.',
     });
   } catch (error) {
     console.error('Erreur serveur /scan :', error);
